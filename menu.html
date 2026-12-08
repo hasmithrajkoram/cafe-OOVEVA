@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#394337">
+  <title>Menu · OOVEVA Café, Hanamkonda</title>
+  <meta name="description" content="Explore OOVEVA’s espresso bar, cold drinks, pizzas, starters, pasta and desserts with prices.">
+  <link rel="icon" href="cups.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <script defer src="table.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap"><a class="brand" href="index.html" aria-label="OOVEVA home"><img src="cups.svg" alt="">OOVEVA</a><nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="menu.html" aria-current="page">Menu</a>
+<a href="about.html">Our story</a>
+<a href="contact.html">Visit us</a></nav><span class="status" data-hours>10 AM – 10 PM IST</span></header>
+<main id="main" class="wrap"><header class="deck"><h1>The menu</h1><p>From the first espresso to the last spoonful of fudge. Menu images are illustrative.</p></header><section class="tools-panel" id="table-tools" aria-label="Plan your visit" hidden>
+<div class="planner-head"><div><h2>Build our table</h2><p>Pick dishes, split the estimate and send your list to friends.</p></div><button class="btn dark" id="open-table">View table (<span id="table-count">0</span>)</button></div>
+<div class="tool-grid">
+<details id="coffee-picker"><summary>Pick my coffee</summary><form id="coffee-form"><label>Temperature <select name="temp"><option value="hot">Hot</option><option value="iced">Iced</option></select></label><label>Flavour <select name="taste"><option value="classic">Classic</option><option value="creamy">Creamy</option><option value="fruity">Fruity</option></select></label><button class="small-btn">Find my coffee</button></form><div id="coffee-results" aria-live="polite"></div></details>
+<details id="pairings"><summary>Pair it with</summary><div id="pair-list"></div></details>
+</div></section>
+<dialog id="table-dialog" aria-labelledby="table-title"><div class="planner-head"><h2 id="table-title">Our table</h2><button class="small-btn" id="close-table" autofocus>Close</button></div><ul id="tray-items"></ul><label>People sharing <input type="number" id="diners" min="1" max="99" value="1" step="1"></label><p id="estimate" aria-live="polite"></p><a class="btn dark" id="share-list" target="_blank" rel="noopener noreferrer" hidden>Share on WhatsApp ↗</a></dialog>
+<p id="added" role="status" class="toast"></p>
+<div class="filters" aria-label="Filter menu by category" role="group" hidden></div><label class="budget" hidden><input type="checkbox" id="budget"> Under ₹300 per item</label><p class="result" aria-live="polite"></p><!-- Add a dish by copying an article into its category. New data-category sections automatically get a filter. Replace each photo box with a local image and descriptive alt text. --><section class="category" data-category="Coffee"><h2>Coffee</h2><div class="menu-grid">
+<article class="item"><img src="cafe-latte.webp" alt="Cafe Latte" class="site-photo" decoding="async" loading="lazy"><div><h3>Cafe Latte</h3><p>₹179</p></div></article>
+<article class="item"><img src="espresso.webp" alt="Espresso" class="site-photo" decoding="async" loading="lazy"><div><h3>Espresso</h3><p>₹99</p></div></article>
+<article class="item"><img src="macchiato.webp" alt="Macchiato" class="site-photo" decoding="async" loading="lazy"><div><h3>Macchiato</h3><p>₹169</p></div></article>
+<article class="item"><img src="mochacciano.webp" alt="Mochacciano" class="site-photo" decoding="async" loading="lazy"><div><h3>Mochacciano</h3><p>₹219</p></div></article>
+<article class="item"><img src="affogato.webp" alt="Affogato" class="site-photo" decoding="async" loading="lazy"><div><h3>Affogato</h3><p>₹229</p></div></article>
+<article class="item"><img src="iced-citrus-brew.webp" alt="Iced Citrus Brew" class="site-photo" decoding="async" loading="lazy"><div><h3>Iced Citrus Brew</h3><p>₹229</p></div></article>
+<article class="item"><img src="ooveva-cold-coffee.webp" alt="Ooveva Cold Coffee" class="site-photo" decoding="async" loading="lazy"><div><h3>Ooveva Cold Coffee</h3><p>₹249</p></div></article>
+<article class="item"><img src="berry-brew.webp" alt="Berry Brew" class="site-photo" decoding="async" loading="lazy"><div><h3>Berry Brew</h3><p>₹239</p></div></article>
+</div></section>
+<section class="category" data-category="Shakes"><h2>Shakes</h2><div class="menu-grid">
+<article class="item"><img src="oreo-shake.webp" alt="Oreo Shake" class="site-photo" decoding="async" loading="lazy"><div><h3>Oreo Shake</h3><p>₹239</p></div></article>
+<article class="item"><img src="kitkat-shake.webp" alt="KitKat Shake" class="site-photo" decoding="async" loading="lazy"><div><h3>KitKat Shake</h3><p>₹229</p></div></article>
+</div></section>
+<section class="category" data-category="Coolers"><h2>Coolers</h2><div class="menu-grid">
+<article class="item"><img src="mango-chilli-margarita.webp" alt="Mango Chilli Margarita" class="site-photo" decoding="async" loading="lazy"><div><h3>Mango Chilli Margarita</h3><p>₹249</p></div></article>
+<article class="item"><img src="minty-melon.webp" alt="Minty Melon" class="site-photo" decoding="async" loading="lazy"><div><h3>Minty Melon</h3><p>₹239</p></div></article>
+<article class="item"><img src="sweet-spicy-peach-cooler.webp" alt="Sweet &amp; Spicy Peach Cooler" class="site-photo" decoding="async" loading="lazy"><div><h3>Sweet &amp; Spicy Peach Cooler</h3><p>₹239</p></div></article>
+<article class="item"><img src="sea-breeze.webp" alt="Sea Breeze" class="site-photo" decoding="async" loading="lazy"><div><h3>Sea Breeze</h3><p>₹249</p></div></article>
+</div></section>
+<section class="category" data-category="Pizza"><h2>Pizza</h2><div class="menu-grid">
+<article class="item"><img src="margharita.webp" alt="Margharita" class="site-photo" decoding="async" loading="lazy"><div><h3>Margharita</h3><p>₹379</p></div></article>
+<article class="item"><img src="farmhouse-pizza.webp" alt="Farmhouse Pizza" class="site-photo" decoding="async" loading="lazy"><div><h3>Farmhouse Pizza</h3><p>₹419</p></div></article>
+<article class="item"><img src="paneer-tikka-pizza.webp" alt="Paneer Tikka Pizza" class="site-photo" decoding="async" loading="lazy"><div><h3>Paneer Tikka Pizza</h3><p>₹399</p></div></article>
+<article class="item"><img src="tandoori-chicken-pizza.webp" alt="Tandoori Chicken Pizza" class="site-photo" decoding="async" loading="lazy"><div><h3>Tandoori Chicken Pizza</h3><p>₹429</p></div></article>
+<article class="item"><img src="crispy-chicken-pesto-crunch.webp" alt="Crispy Chicken Pesto Crunch" class="site-photo" decoding="async" loading="lazy"><div><h3>Crispy Chicken Pesto Crunch</h3><p>₹449</p></div></article>
+<article class="item"><img src="barbecue-chicken-pizza.webp" alt="Barbecue Chicken Pizza" class="site-photo" decoding="async" loading="lazy"><div><h3>Barbecue Chicken Pizza</h3><p>₹429</p></div></article>
+</div></section>
+<section class="category" data-category="Starters"><h2>Starters</h2><div class="menu-grid">
+<article class="item"><img src="cheesy-turkish-chicken.webp" alt="Cheesy Turkish Chicken" class="site-photo" decoding="async" loading="lazy"><div><h3>Cheesy Turkish Chicken</h3><p>₹329</p></div></article>
+<article class="item"><img src="thai-basil.webp" alt="Thai Basil" class="site-photo" decoding="async" loading="lazy"><div><h3>Thai Basil</h3><p>₹299</p></div></article>
+<article class="item"><img src="korean-fried-chicken.webp" alt="Korean Fried Chicken" class="site-photo" decoding="async" loading="lazy"><div><h3>Korean Fried Chicken</h3><p>₹369</p></div></article>
+<article class="item"><img src="french-fries.webp" alt="French Fries" class="site-photo" decoding="async" loading="lazy"><div><h3>French Fries</h3><p>₹179</p></div></article>
+<article class="item"><img src="french-fries-loaded.webp" alt="French Fries Loaded" class="site-photo" decoding="async" loading="lazy"><div><h3>French Fries Loaded</h3><p>₹249</p></div></article>
+</div></section>
+<section class="category" data-category="Sandwiches"><h2>Sandwiches</h2><div class="menu-grid">
+<article class="item"><img src="paneer-tikka-sandwich.webp" alt="Paneer Tikka Sandwich" class="site-photo" decoding="async" loading="lazy"><div><h3>Paneer Tikka Sandwich</h3><p>₹279</p></div></article>
+<article class="item"><img src="garden-grill-sandwich.webp" alt="Garden Grill Sandwich" class="site-photo" decoding="async" loading="lazy"><div><h3>Garden Grill Sandwich</h3><p>₹249</p></div></article>
+<article class="item"><img src="tandoori-chicken-sandwich.webp" alt="Tandoori Chicken Sandwich" class="site-photo" decoding="async" loading="lazy"><div><h3>Tandoori Chicken Sandwich</h3><p>₹299</p></div></article>
+<article class="item"><img src="pesto-chicken-sandwich.webp" alt="Pesto Chicken Sandwich" class="site-photo" decoding="async" loading="lazy"><div><h3>Pesto Chicken Sandwich</h3><p>₹399</p></div></article>
+</div></section>
+<section class="category" data-category="Main Course"><h2>Main Course</h2><div class="menu-grid">
+<article class="item"><img src="thai-red-curry-chicken.webp" alt="Thai Red Curry Chicken" class="site-photo" decoding="async" loading="lazy"><div><h3>Thai Red Curry Chicken</h3><p>₹349</p></div></article>
+<article class="item"><img src="tempered-curd-rice.webp" alt="Tempered Curd Rice" class="site-photo" decoding="async" loading="lazy"><div><h3>Tempered Curd Rice</h3><p>₹229</p></div></article>
+<article class="item"><img src="matka-dum-biryani-chicken.webp" alt="Matka Dum Biryani Chicken" class="site-photo" decoding="async" loading="lazy"><div><h3>Matka Dum Biryani Chicken</h3><p>₹349</p></div></article>
+<article class="item"><img src="matka-dum-biryani-paneer.webp" alt="Matka Dum Biryani Paneer" class="site-photo" decoding="async" loading="lazy"><div><h3>Matka Dum Biryani Paneer</h3><p>₹299</p></div></article>
+</div></section>
+<section class="category" data-category="Pasta"><h2>Pasta</h2><div class="menu-grid">
+<article class="item"><img src="spaghetti-aglio-e-olio.webp" alt="Spaghetti Aglio e Olio" class="site-photo" decoding="async" loading="lazy"><div><h3>Spaghetti Aglio e Olio</h3><p>₹299</p></div></article>
+<article class="item"><img src="arrabiatta.webp" alt="Arrabiatta" class="site-photo" decoding="async" loading="lazy"><div><h3>Arrabiatta</h3><p>2 options · Ask for pricing</p></div></article>
+<article class="item"><img src="alfredo.webp" alt="Alfredo" class="site-photo" decoding="async" loading="lazy"><div><h3>Alfredo</h3><p>2 options · Ask for pricing</p></div></article>
+<article class="item"><img src="pesto-genovese.webp" alt="Pesto Genovese" class="site-photo" decoding="async" loading="lazy"><div><h3>Pesto Genovese</h3><p>2 options · Ask for pricing</p></div></article>
+<article class="item"><img src="salsa-rosa.webp" alt="Salsa Rosa" class="site-photo" decoding="async" loading="lazy"><div><h3>Salsa Rosa</h3><p>2 options · Ask for pricing</p></div></article>
+</div></section>
+<section class="category" data-category="Sliders"><h2>Sliders</h2><div class="menu-grid">
+<article class="item"><img src="golden-crunch-chicken-burger.webp" alt="Golden Crunch Chicken Burger" class="site-photo" decoding="async" loading="lazy"><div><h3>Golden Crunch Chicken Burger</h3><p>₹299</p></div></article>
+<article class="item"><img src="korean-chicken-slider.webp" alt="Korean Chicken Slider" class="site-photo" decoding="async" loading="lazy"><div><h3>Korean Chicken Slider</h3><p>₹369</p></div></article>
+<article class="item"><img src="aloo-tikki-slider.webp" alt="Aloo Tikki Slider" class="site-photo" decoding="async" loading="lazy"><div><h3>Aloo Tikki Slider</h3><p>₹229</p></div></article>
+</div></section>
+<section class="category" data-category="Desserts"><h2>Desserts</h2><div class="menu-grid">
+<article class="item"><img src="hot-chocolate-fudge.webp" alt="Hot Chocolate Fudge" class="site-photo" decoding="async" loading="lazy"><div><h3>Hot Chocolate Fudge</h3><p>₹329</p></div></article>
+<article class="item"><img src="blueberry-cheese-cake.webp" alt="Blueberry Cheese Cake" class="site-photo" decoding="async" loading="lazy"><div><h3>Blueberry Cheese Cake</h3><p>₹249</p></div></article>
+</div></section></main>
+<footer><div class="wrap"><div><a class="word" href="index.html">OOVEVA</a><p>Subedari, Hanamkonda</p></div><div><a href="tel:+918247345197">+91 8247345197</a><br><a href="contact.html">Hours &amp; directions →</a></div></div></footer>
+</body></html>
